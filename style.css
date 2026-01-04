@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body{
+      font-family: "Roboto", sans-serif;
+    margin: 0;
+}
+#nav_menu{
+    background-color: #4834d4;
+}
+#nav_menu ul{
+list-style:none;
+margin: 0;
+padding: 0;
+
+}
+#nav_menu ul li{
+display:inline-block;
+position:relative;
+}
+#nav_menu ul li a{
+    display:block;
+    padding:12px 15px;
+    color:white;
+    font-size:20px;
+text-decoration:none;
+}
+#nav_menu ul li a:hover{
+    background-color:#686de0 ;
+}
+/* Dropdown Menu Style */
+#nav_menu ul ul {
+    position:absolute;
+    left:0;
+    top:47px;
+    background-color: #273c75;
+    width:230px;
+    display:none;
+}
+#nav_menu ul ul li{
+    display:block;
+}
+#nav_menu ul ul li a:hover{
+    
+background-color:#3742fa ;
+}
+
+#nav_menu ul li:hover{
+    background-color:#686de0 ;
+}
+
+#nav_menu ul li:hover ul {
+    display: block;
+}
+
